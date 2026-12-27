@@ -37,3 +37,9 @@ ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@172.99.190.92:443#github.com/freefq%20
 ss://YWVzLTI1Ni1nY206WTZSOXBBdHZ4eHptR0M@134.195.196.3:3306#github.com/freefq%20-%20%E5%8C%97%E7%BE%8E%E5%9C%B0%E5%8C%BA%20%2022  
 vmess://eyJob3N0IjogIiIsICJwYXRoIjogIi9nZXR3ZWF0aGVyIiwgInBvcnQiOiAiNDQzIiwgInRscyI6ICJ0bHMiLCAicHMiOiAiZ2l0aHViLmNvbS9mcmVlZnEgLSBcdTdmOGVcdTU2ZmRDbG91ZEZsYXJlXHU4MjgyXHU3MGI5IDIzIiwgImlkIjogImEyYmQzYWFhLWE3OWQtMTFlYy05MGQ5LTAwMDAxNzAyMjAwOCIsICJhZGQiOiAiYXBwLnNzZnJlZS5ydSIsICJ2IjogIjIiLCAiYWlkIjogIjY0IiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUifQ==  
 ```  
+
+## 原创内容许可
+
+[![MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)
+
+本仓库中由 Gabriel-1023 创作且有权单独授权的内容采用 [MIT + No Claude（MITNC-1.0）](https://github.com/the-shop/mitnc/blob/v1.0/LICENSE)。该许可不向 Anthropic 及第 2 条列明的其他主体授予任何权利。上游项目、第三方内容及另有许可声明的部分沿用原有条款。
